@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-11-29 05:13:59",
+  "updated_at": "2026-11-29 14:56:28",
   "stats": {
-    "total_seen": 325,
+    "total_seen": 326,
     "high_value_count": 51,
-    "deduplicated_count": 275,
+    "deduplicated_count": 276,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.chickpt.com.tw/job-XDA1QdBQXmjx",
+      "title": "ai標記人員",
+      "url": "https://www.chickpt.com.tw/job-XDA1QdBQXmjx",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-29 14:56:26"
+    },
     {
       "post_id": "https://www.chickpt.com.tw/job-Qkz1GyAkx08v",
       "title": "AI 對話回覆品質評分（中文＋英文）",
@@ -888,24 +906,6 @@
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
       "created_at": "2026-10-20 10:50:46"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26101617TIRM37",
-      "title": "手機短影音拍攝剪輯10支",
-      "url": "https://www.tasker.com.tw/cases/TK26101617TIRM37",
-      "source": "Tasker出任務",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-10-19 11:55:10"
     }
   ],
   "feedback_logs": [],

@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-11-30 18:09:17",
+  "updated_at": "2026-12-01 13:54:22",
   "stats": {
-    "total_seen": 327,
+    "total_seen": 328,
     "high_value_count": 51,
-    "deduplicated_count": 277,
+    "deduplicated_count": 278,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.chickpt.com.tw/job-bAn5EJRM80vW",
+      "title": "口腔保養產品介紹簡報",
+      "url": "https://www.chickpt.com.tw/job-bAn5EJRM80vW",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-01 13:54:21"
+    },
     {
       "post_id": "https://www.ptt.cc/bbs/soho/M.1796013821.A.404.html",
       "title": "[徵才] 賽車活動品牌徵求熱血遠端企劃助理",
@@ -888,24 +906,6 @@
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
       "created_at": "2026-10-20 10:50:48"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/96w4n",
-      "title": "專案執行 / 社群計畫企劃 (Project Specialist)",
-      "url": "https://www.104.com.tw/job/96w4n",
-      "source": "104 (財團法人台灣網路資訊中心)",
-      "score": 78,
-      "x_budget": 80,
-      "y_urgency": 1.0,
-      "vector": {
-        "urgency": 0.75,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+6(自動化) Y:+5(報酬) | 商機座標 Dash-X:80 Dash-Y:+1.0",
-      "created_at": "2026-10-20 10:50:46"
     }
   ],
   "feedback_logs": [],

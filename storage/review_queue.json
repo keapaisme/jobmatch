@@ -1,10 +1,18 @@
 {
   "rv_001": {
-    "title": "學術研究｜公開社群貼文資料整理（Excel）",
-    "url": "https://www.chickpt.com.tw/job-BxV0bKy82mjE",
-    "x_score": 8,
+    "title": "[代買] 2026 ONEUS WORLD TOUR IN TAIPEI",
+    "url": "https://www.ptt.cc/bbs/HelpBuy/M.1796574960.A.418.html",
+    "x_score": 6,
     "y_score": 0,
     "quadrant": "Q4",
-    "category": "data_automation"
+    "category": "ai_planning"
+  },
+  "rv_002": {
+    "title": "[代買] Minami \"Timesick Traveler in Taipei",
+    "url": "https://www.ptt.cc/bbs/HelpBuy/M.1796575126.A.87E.html",
+    "x_score": 6,
+    "y_score": 0,
+    "quadrant": "Q4",
+    "category": "ai_planning"
   }
 }

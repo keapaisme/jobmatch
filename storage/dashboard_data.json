@@ -1,12 +1,48 @@
 {
-  "updated_at": "2026-12-07 18:16:25",
+  "updated_at": "2026-12-08 09:33:36",
   "stats": {
-    "total_seen": 331,
+    "total_seen": 333,
     "high_value_count": 51,
-    "deduplicated_count": 281,
+    "deduplicated_count": 283,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.chickpt.com.tw/job-K3N0O9Lav1rb",
+      "title": "AI,CVAT 標記 196 張影格（單次、當日遠端交付）",
+      "url": "https://www.chickpt.com.tw/job-K3N0O9Lav1rb",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-08 09:33:34"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-yMa5Bw68K0JN",
+      "title": "Meta廣告設定教學",
+      "url": "https://www.chickpt.com.tw/job-yMa5Bw68K0JN",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-08 09:33:34"
+    },
     {
       "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1796575126.A.87E.html",
       "title": "[代買] Minami \"Timesick Traveler in Taipei",
@@ -858,42 +894,6 @@
       "title": "電商商品製作 使用AI工具 大量生成",
       "url": "https://www.tasker.com.tw/cases/TK26101914TNQX08",
       "source": "Tasker出任務",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-10-22 11:01:50"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26101916KHGT92",
-      "title": "想製作一系列AI短片",
-      "url": "https://www.tasker.com.tw/cases/TK26101916KHGT92",
-      "source": "Tasker出任務",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-10-22 11:01:50"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-k6z0rxpMe1pW",
-      "title": "10/28  【HL 3v3 夜光聯賽｜誠徵「夜間賽事運動攝影/短影音剪輯」",
-      "url": "https://www.chickpt.com.tw/job-k6z0rxpMe1pW",
-      "source": "小雞上工-電腦",
       "score": 65,
       "x_budget": 80,
       "y_urgency": 0.0,

@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-08 22:59:12",
+  "updated_at": "2026-12-09 09:13:53",
   "stats": {
-    "total_seen": 334,
+    "total_seen": 335,
     "high_value_count": 51,
-    "deduplicated_count": 284,
+    "deduplicated_count": 285,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1796800268.A.F66.html",
+      "title": "[韓國] ♥HR赫蓮娜/LA MER海洋拉娜/Guerlain嬌蘭",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1796800268.A.F66.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-09 09:13:52"
+    },
     {
       "post_id": "https://www.chickpt.com.tw/job-R240jkpqqmnJ",
       "title": "熟悉Excel作圖和Ppt！",
@@ -888,24 +906,6 @@
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
       "created_at": "2026-10-22 16:30:18"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26101914FYIC02",
-      "title": "短期美術設計及企劃設計",
-      "url": "https://www.tasker.com.tw/cases/TK26101914FYIC02",
-      "source": "Tasker出任務",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-10-22 11:01:50"
     }
   ],
   "feedback_logs": [],

@@ -1,106 +1,16 @@
 {
-  "updated_at": "2026-08-19 23:15:49",
+  "updated_at": "2026-12-11 13:21:18",
   "stats": {
-    "total_seen": 120,
-    "high_value_count": 50,
-    "deduplicated_count": 70,
+    "total_seen": 337,
+    "high_value_count": 51,
+    "deduplicated_count": 287,
     "feedback_count": 0
   },
   "opportunities": [
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081909YBDG39",
-      "title": "製作莊振凱「八字命」歌唱肢體語言教學影片",
-      "url": "https://www.tasker.com.tw/cases/TK26081909YBDG39",
-      "source": "Tasker出任務",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-19 06:00:48"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081911CUGH32",
-      "title": "文字排版",
-      "url": "https://www.tasker.com.tw/cases/TK26081911CUGH32",
-      "source": "Tasker出任務",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-19 04:00:48"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081909NGVX01",
-      "title": "徵求企業AI流程自動化講師",
-      "url": "https://www.tasker.com.tw/cases/TK26081909NGVX01",
-      "source": "Tasker出任務",
-      "score": 70,
-      "x_budget": 90,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
-      "created_at": "2026-08-19 02:00:48"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081817IZQA68",
-      "title": "活動企劃",
-      "url": "https://www.tasker.com.tw/cases/TK26081817IZQA68",
-      "source": "Tasker出任務",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-18 10:00:47"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/93nac",
-      "title": "影音剪輯師｜短影音／課程影音｜外包合作",
-      "url": "https://www.104.com.tw/job/93nac",
-      "source": "104 (壯潤有限公司)",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-18 06:00:48"
-    },
-    {
-      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1787017899.A.887.html",
-      "title": "[代買] 2026 FNC BAND KINGDOM IN TAIPEI",
-      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1787017899.A.887.html",
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1796917569.A.549.html",
+      "title": "[英國] ★長期代買 MAX MARA/self-portrait/WEEKEND MaxMara/PINKO",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1796917569.A.549.html",
       "source": "PTT-HelpBuy",
       "score": 65,
       "x_budget": 80,
@@ -113,12 +23,30 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-18 04:00:47"
+      "created_at": "2026-12-10 21:53:20"
     },
     {
-      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1787016296.A.7F8.html",
-      "title": "[美國] grailed代刷 grailed代購 grailed代買",
-      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1787016296.A.7F8.html",
+      "post_id": "https://www.chickpt.com.tw/job-noj1WYyXK0bO",
+      "title": "AI 影片標記｜在家做・無經驗可",
+      "url": "https://www.chickpt.com.tw/job-noj1WYyXK0bO",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-10 02:14:07"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1796800268.A.F66.html",
+      "title": "[韓國] ♥HR赫蓮娜/LA MER海洋拉娜/Guerlain嬌蘭",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1796800268.A.F66.html",
       "source": "PTT-HelpBuy",
       "score": 65,
       "x_budget": 80,
@@ -131,12 +59,12 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-18 04:00:47"
+      "created_at": "2026-12-09 09:13:52"
     },
     {
-      "post_id": "https://www.chickpt.com.tw/job-K3N0O9aar1rb",
-      "title": "要幫忙整理xq今年的數據，會使用xq及excel自行在家用電腦工作",
-      "url": "https://www.chickpt.com.tw/job-K3N0O9aar1rb",
+      "post_id": "https://www.chickpt.com.tw/job-R240jkpqqmnJ",
+      "title": "熟悉Excel作圖和Ppt！",
+      "url": "https://www.chickpt.com.tw/job-R240jkpqqmnJ",
       "source": "小雞上工-電腦",
       "score": 70,
       "x_budget": 90,
@@ -149,12 +77,48 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
-      "created_at": "2026-08-17 13:00:45"
+      "created_at": "2026-12-08 22:59:07"
     },
     {
-      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1786964432.A.FDF.html",
-      "title": "[代買] Young K Solo Tour in TAIPEI",
-      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1786964432.A.FDF.html",
+      "post_id": "https://www.chickpt.com.tw/job-K3N0O9Lav1rb",
+      "title": "AI,CVAT 標記 196 張影格（單次、當日遠端交付）",
+      "url": "https://www.chickpt.com.tw/job-K3N0O9Lav1rb",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-08 09:33:34"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-yMa5Bw68K0JN",
+      "title": "Meta廣告設定教學",
+      "url": "https://www.chickpt.com.tw/job-yMa5Bw68K0JN",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-08 09:33:34"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1796575126.A.87E.html",
+      "title": "[代買] Minami \"Timesick Traveler in Taipei",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1796575126.A.87E.html",
       "source": "PTT-HelpBuy",
       "score": 65,
       "x_budget": 80,
@@ -167,13 +131,13 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-17 12:00:48"
+      "created_at": "2026-12-06 23:51:40"
     },
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081413WITE05",
-      "title": "小智ai 服務器安裝設定",
-      "url": "https://www.tasker.com.tw/cases/TK26081413WITE05",
-      "source": "Tasker出任務",
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1796574960.A.418.html",
+      "title": "[代買] 2026 ONEUS WORLD TOUR IN TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1796574960.A.418.html",
+      "source": "PTT-HelpBuy",
       "score": 65,
       "x_budget": 80,
       "y_urgency": 0.0,
@@ -185,13 +149,31 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-17 06:00:45"
+      "created_at": "2026-12-06 23:51:40"
     },
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081411HCXH06",
-      "title": "app ai聊天機器人(安卓 IOS）",
-      "url": "https://www.tasker.com.tw/cases/TK26081411HCXH06",
-      "source": "Tasker出任務",
+      "post_id": "https://www.chickpt.com.tw/job-BxV0bKy82mjE",
+      "title": "學術研究｜公開社群貼文資料整理（Excel）",
+      "url": "https://www.chickpt.com.tw/job-BxV0bKy82mjE",
+      "source": "小雞上工-電腦",
+      "score": 70,
+      "x_budget": 90,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.9,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
+      "created_at": "2026-12-05 00:33:45"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-bAn5EJRM80vW",
+      "title": "口腔保養產品介紹簡報",
+      "url": "https://www.chickpt.com.tw/job-bAn5EJRM80vW",
+      "source": "小雞上工-電腦",
       "score": 65,
       "x_budget": 80,
       "y_urgency": 0.0,
@@ -203,121 +185,229 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-08-17 04:00:47"
+      "created_at": "2026-12-01 13:54:21"
     },
     {
-      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1786880778.A.42E.html",
-      "title": "[代買] LenaMiu Love Meets Meeting in Taipei",
-      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1786880778.A.42E.html",
-      "source": "PTT-HelpBuy",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
+      "post_id": "https://www.ptt.cc/bbs/soho/M.1796013821.A.404.html",
+      "title": "[徵才] 賽車活動品牌徵求熱血遠端企劃助理",
+      "url": "https://www.ptt.cc/bbs/soho/M.1796013821.A.404.html",
+      "source": "PTT-SOHO",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
+        "urgency": 0.5,
+        "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-16 12:00:48"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-30 05:50:29"
     },
     {
-      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1786768915.A.1B0.html",
-      "title": "[英國] Harrods 退稅代購 Loewe Longchamp Miumiu PRADA ALAIA BV",
-      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1786768915.A.1B0.html",
-      "source": "PTT-HelpBuy",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-15 05:00:51"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/94uft",
-      "title": "短期排版兼包貨人員",
-      "url": "https://www.104.com.tw/job/94uft",
-      "source": "104 (宇全企業有限公司)",
-      "score": 30,
-      "x_budget": 25,
-      "y_urgency": -0.6,
-      "vector": {
-        "urgency": 0.35,
-        "budget": 0.25,
-        "skill_fit": 0.5,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q3 | X:-5(自動化) Y:-3(報酬) | 商機座標 Dash-X:25 Dash-Y:-0.6",
-      "created_at": "2026-08-14 17:00:49"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-eVz1Nzkga1aB",
-      "title": "徵教學用美睫麻豆",
-      "url": "https://www.chickpt.com.tw/job-eVz1Nzkga1aB",
+      "post_id": "https://www.chickpt.com.tw/job-XDA1QdBQXmjx",
+      "title": "ai標記人員",
+      "url": "https://www.chickpt.com.tw/job-XDA1QdBQXmjx",
       "source": "小雞上工-電腦",
       "score": 65,
-      "x_budget": 60,
-      "y_urgency": 0.8,
+      "x_budget": 80,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.7,
-        "budget": 0.6,
+        "urgency": 0.5,
+        "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+2(自動化) Y:+4(報酬) | 商機座標 Dash-X:60 Dash-Y:+0.8",
-      "created_at": "2026-08-14 13:00:51"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-29 14:56:26"
     },
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081116FCNI29",
-      "title": "我們在找一位 Python 與 AI 開源庫的設計師",
-      "url": "https://www.tasker.com.tw/cases/TK26081116FCNI29",
-      "source": "Tasker出任務",
-      "score": 88,
-      "x_budget": 90,
-      "y_urgency": 1.4,
-      "vector": {
-        "urgency": 0.85,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+8(自動化) Y:+7(報酬) | 商機座標 Dash-X:90 Dash-Y:+1.4",
-      "created_at": "2026-08-14 10:00:51"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081117PCRK18",
-      "title": "AI 自動化服務",
-      "url": "https://www.tasker.com.tw/cases/TK26081117PCRK18",
-      "source": "Tasker出任務",
-      "score": 92,
-      "x_budget": 95,
-      "y_urgency": 1.6,
-      "vector": {
-        "urgency": 0.9,
-        "budget": 0.95,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+9(自動化) Y:+8(報酬) | 商機座標 Dash-X:95 Dash-Y:+1.6",
-      "created_at": "2026-08-14 10:00:49"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-k6z0rxLj91pW",
-      "title": "Rhino教學",
-      "url": "https://www.chickpt.com.tw/job-k6z0rxLj91pW",
+      "post_id": "https://www.chickpt.com.tw/job-Qkz1GyAkx08v",
+      "title": "AI 對話回覆品質評分（中文＋英文）",
+      "url": "https://www.chickpt.com.tw/job-Qkz1GyAkx08v",
       "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-25 16:41:45"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1795346898.A.E6F.html",
+      "title": "[代買] 2027 VERIVERY CONCERT TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1795346898.A.E6F.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-22 13:57:23"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1795273986.A.FA8.html",
+      "title": "[英國] ★Selfridges回饋10% YSL/LOEWE/Owala/DIOR/ALLSAINTS/BV",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1795273986.A.FA8.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-21 22:43:12"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1795257653.A.D33.html",
+      "title": "[代買] CRAVITY CONCERT〈SONOROUS〉IN TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1795257653.A.D33.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-21 14:04:15"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-BZQ1oo42z1qx",
+      "title": "幫我做簡報跟螢幕錄影報告",
+      "url": "https://www.chickpt.com.tw/job-BZQ1oo42z1qx",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-17 01:29:00"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-yMa5BDLnqmJN",
+      "title": "服裝修改＋縫紉教學",
+      "url": "https://www.chickpt.com.tw/job-yMa5BDLnqmJN",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-16 14:35:10"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/Soft_Job/M.1794673657.A.706.html",
+      "title": "AI coding agent 紅了後對公司的影響觀察",
+      "url": "https://www.ptt.cc/bbs/Soft_Job/M.1794673657.A.706.html",
+      "source": "PTT-Soft_Job",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-14 21:55:18"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-VK8m2AE2x0wo",
+      "title": "希望能寫一個呈報的公司企劃書",
+      "url": "https://www.chickpt.com.tw/job-VK8m2AE2x0wo",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-12 19:28:07"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-DoVmkMOak5XL",
+      "title": "Google 表單設計＋試算表一對一教學",
+      "url": "https://www.chickpt.com.tw/job-DoVmkMOak5XL",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-12 19:28:07"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-yMa5BDM7vmJN",
+      "title": "11/14國一數學教學",
+      "url": "https://www.chickpt.com.tw/job-yMa5BDM7vmJN",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-12 06:13:41"
+    },
+    {
+      "post_id": "https://www.104.com.tw/job/97i69",
+      "title": "AI 動作捕捉專案助理｜AI Motion Capture Project Assistant",
+      "url": "https://www.104.com.tw/job/97i69",
+      "source": "104 (FPT_艾福提資訊有限公司)",
       "score": 78,
       "x_budget": 80,
       "y_urgency": 1.0,
@@ -329,599 +419,497 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q1 | X:+6(自動化) Y:+5(報酬) | 商機座標 Dash-X:80 Dash-Y:+1.0",
-      "created_at": "2026-08-14 09:00:51"
+      "created_at": "2026-11-11 13:27:34"
     },
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081109TYBB25",
-      "title": "短影音",
-      "url": "https://www.tasker.com.tw/cases/TK26081109TYBB25",
-      "source": "Tasker出任務",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-14 03:00:52"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/8z14g",
-      "title": "【外包接案】短影音剪輯師｜論件計酬，歡迎大學生接案！",
-      "url": "https://www.104.com.tw/job/8z14g",
-      "source": "104 (星創網絡新媒體有限公司)",
-      "score": 75,
+      "post_id": "https://www.chickpt.com.tw/job-RlbmPneK258K",
+      "title": "做一份PPT",
+      "url": "https://www.chickpt.com.tw/job-RlbmPneK258K",
+      "source": "小雞上工-電腦",
+      "score": 65,
       "x_budget": 80,
-      "y_urgency": 0.8,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.7,
+        "urgency": 0.5,
         "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+6(自動化) Y:+4(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.8",
-      "created_at": "2026-08-13 23:00:51"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-10 22:45:43"
     },
     {
-      "post_id": "https://www.104.com.tw/job/94tn4",
-      "title": "遠端AI客製化設計校稿人員",
-      "url": "https://www.104.com.tw/job/94tn4",
-      "source": "104 (沐盾有限公司)",
-      "score": 88,
-      "x_budget": 85,
-      "y_urgency": 1.6,
-      "vector": {
-        "urgency": 0.9,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+8(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.6",
-      "created_at": "2026-08-13 17:00:48"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081023KGMR39",
-      "title": "製作2分鐘的AI影片",
-      "url": "https://www.tasker.com.tw/cases/TK26081023KGMR39",
-      "source": "Tasker出任務",
-      "score": 88,
-      "x_budget": 90,
-      "y_urgency": 1.4,
-      "vector": {
-        "urgency": 0.85,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+8(自動化) Y:+7(報酬) | 商機座標 Dash-X:90 Dash-Y:+1.4",
-      "created_at": "2026-08-13 16:00:48"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26052713VBMJ97",
-      "title": "AI影片生成發案",
-      "url": "https://www.tasker.com.tw/cases/TK26052713VBMJ97",
-      "source": "Tasker出任務",
-      "score": 92,
-      "x_budget": 95,
-      "y_urgency": 1.6,
-      "vector": {
-        "urgency": 0.9,
-        "budget": 0.95,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+9(自動化) Y:+8(報酬) | 商機座標 Dash-X:95 Dash-Y:+1.6",
-      "created_at": "2026-08-13 14:00:49"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-yMa5BDkMemJN",
-      "title": "協助製作活動用簡報",
-      "url": "https://www.chickpt.com.tw/job-yMa5BDkMemJN",
+      "post_id": "https://www.chickpt.com.tw/job-VK8m2AE4x0wo",
+      "title": "餐飲趨勢課期中ppt製作 僅需10頁以上即可 可用AI生成",
+      "url": "https://www.chickpt.com.tw/job-VK8m2AE4x0wo",
       "source": "小雞上工-電腦",
-      "score": 78,
+      "score": 65,
       "x_budget": 80,
-      "y_urgency": 1.0,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.75,
+        "urgency": 0.5,
         "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+6(自動化) Y:+5(報酬) | 商機座標 Dash-X:80 Dash-Y:+1.0",
-      "created_at": "2026-08-13 06:00:52"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-10 01:06:19"
     },
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081011IGBH77",
-      "title": "內部表單網站自動化，Ai Agent",
-      "url": "https://www.tasker.com.tw/cases/TK26081011IGBH77",
-      "source": "Tasker出任務",
-      "score": 85,
-      "x_budget": 90,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+8(自動化) Y:+6(報酬) | 商機座標 Dash-X:90 Dash-Y:+1.2",
-      "created_at": "2026-08-13 04:00:51"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080811NTVJ99",
-      "title": "AI 語音生成&後製合作人員(無經驗可)",
-      "url": "https://www.tasker.com.tw/cases/TK26080811NTVJ99",
-      "source": "Tasker出任務",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-13 03:00:52"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/8vpj2",
-      "title": "【居家遠端】n8n 自動化 專案諮詢師",
-      "url": "https://www.104.com.tw/job/8vpj2",
-      "source": "104 (墨宇股份有限公司)",
-      "score": 88,
-      "x_budget": 90,
-      "y_urgency": 1.4,
-      "vector": {
-        "urgency": 0.85,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+8(自動化) Y:+7(報酬) | 商機座標 Dash-X:90 Dash-Y:+1.4",
-      "created_at": "2026-08-13 00:00:45"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080922EHXL40",
-      "title": "餐廳週年慶活動海報",
-      "url": "https://www.tasker.com.tw/cases/TK26080922EHXL40",
-      "source": "Tasker出任務",
-      "score": 80,
-      "x_budget": 85,
-      "y_urgency": 1.0,
-      "vector": {
-        "urgency": 0.75,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+5(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.0",
-      "created_at": "2026-08-12 15:00:49"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080920NHVJ20",
-      "title": "長期合作｜人物訪談短影音攝影師｜北中南皆徵",
-      "url": "https://www.tasker.com.tw/cases/TK26080920NHVJ20",
-      "source": "Tasker出任務",
-      "score": 75,
-      "x_budget": 70,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.7,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+4(自動化) Y:+6(報酬) | 商機座標 Dash-X:70 Dash-Y:+1.2",
-      "created_at": "2026-08-12 13:00:52"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080920TBQH70",
-      "title": "長期包月｜短影音粗剪剪輯師｜40～50支／月",
-      "url": "https://www.tasker.com.tw/cases/TK26080920TBQH70",
-      "source": "Tasker出任務",
-      "score": 78,
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1794151979.A.F28.html",
+      "title": "[英國] ★換季折扣 COACH/ALLSAINTS/LONGCHAMP/TORY BURCH/RIMOWA",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1794151979.A.F28.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
       "x_budget": 80,
-      "y_urgency": 1.0,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.75,
+        "urgency": 0.5,
         "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+6(自動化) Y:+5(報酬) | 商機座標 Dash-X:80 Dash-Y:+1.0",
-      "created_at": "2026-08-12 13:00:49"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-08 21:36:46"
     },
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081215MBFD90",
-      "title": "需要客製家具",
-      "url": "https://www.tasker.com.tw/cases/TK26081215MBFD90",
-      "source": "Tasker出任務",
-      "score": 57,
-      "x_budget": 40,
-      "y_urgency": 1.0,
-      "vector": {
-        "urgency": 0.75,
-        "budget": 0.4,
-        "skill_fit": 0.5,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q2 | X:-2(自動化) Y:+5(報酬) | 商機座標 Dash-X:40 Dash-Y:+1.0",
-      "created_at": "2026-08-12 12:00:51"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-VK8m2A9oj0wo",
-      "title": "word 排版 10分鐘內可以搞定",
-      "url": "https://www.chickpt.com.tw/job-VK8m2A9oj0wo",
+      "post_id": "https://www.chickpt.com.tw/job-qr3mAoWbD57P",
+      "title": "【單次任務】寵物短影音剪輯（已有素材/約30秒/1,500元/可遠端）",
+      "url": "https://www.chickpt.com.tw/job-qr3mAoWbD57P",
       "source": "小雞上工-電腦",
-      "score": 82,
-      "x_budget": 90,
-      "y_urgency": 1.0,
-      "vector": {
-        "urgency": 0.75,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+8(自動化) Y:+5(報酬) | 商機座標 Dash-X:90 Dash-Y:+1.0",
-      "created_at": "2026-08-12 11:00:51"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081215RJQX23",
-      "title": "pdf轉excel",
-      "url": "https://www.tasker.com.tw/cases/TK26081215RJQX23",
-      "source": "Tasker出任務",
-      "score": 80,
-      "x_budget": 85,
-      "y_urgency": 1.0,
-      "vector": {
-        "urgency": 0.75,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+5(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.0",
-      "created_at": "2026-08-12 10:00:50"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081214RVGE39",
-      "title": "「影片剪輯、AI動畫／影片製作",
-      "url": "https://www.tasker.com.tw/cases/TK26081214RVGE39",
-      "source": "Tasker出任務",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-12 07:00:49"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081213SAUI78",
-      "title": "AI 軟體/程式客製化撰寫",
-      "url": "https://www.tasker.com.tw/cases/TK26081213SAUI78",
-      "source": "Tasker出任務",
-      "score": 92,
-      "x_budget": 95,
-      "y_urgency": 1.6,
-      "vector": {
-        "urgency": 0.9,
-        "budget": 0.95,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+9(自動化) Y:+8(報酬) | 商機座標 Dash-X:95 Dash-Y:+1.6",
-      "created_at": "2026-08-12 06:00:48"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080912POIE08",
-      "title": "ai 影片內容",
-      "url": "https://www.tasker.com.tw/cases/TK26080912POIE08",
-      "source": "Tasker出任務",
-      "score": 88,
-      "x_budget": 90,
-      "y_urgency": 1.4,
-      "vector": {
-        "urgency": 0.85,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+8(自動化) Y:+7(報酬) | 商機座標 Dash-X:90 Dash-Y:+1.4",
-      "created_at": "2026-08-12 05:00:51"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-qr3mAogZy57P",
-      "title": "修復照片（人工，使用AI勿來）",
-      "url": "https://www.chickpt.com.tw/job-qr3mAogZy57P",
-      "source": "小雞上工-電腦",
-      "score": 45,
-      "x_budget": 25,
-      "y_urgency": 0.6,
-      "vector": {
-        "urgency": 0.65,
-        "budget": 0.25,
-        "skill_fit": 0.5,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q2 | X:-5(自動化) Y:+3(報酬) | 商機座標 Dash-X:25 Dash-Y:+0.6",
-      "created_at": "2026-08-12 04:00:49"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/91opx",
-      "title": "專案行銷企劃",
-      "url": "https://www.104.com.tw/job/91opx",
-      "source": "104 (MINGCHU 名廚_早耕田股份有限公司)",
-      "score": 78,
+      "score": 65,
       "x_budget": 80,
-      "y_urgency": 1.0,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.75,
+        "urgency": 0.5,
         "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+6(自動化) Y:+5(報酬) | 商機座標 Dash-X:80 Dash-Y:+1.0",
-      "created_at": "2026-08-12 00:00:48"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-08 12:39:47"
     },
     {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080822GQPX88",
-      "title": "ai客服及庫存管理",
-      "url": "https://www.tasker.com.tw/cases/TK26080822GQPX88",
-      "source": "Tasker出任務",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-11 16:00:51"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080822UJLA85",
-      "title": "ai客服自動回覆",
-      "url": "https://www.tasker.com.tw/cases/TK26080822UJLA85",
-      "source": "Tasker出任務",
-      "score": 88,
-      "x_budget": 95,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.95,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+9(自動化) Y:+6(報酬) | 商機座標 Dash-X:95 Dash-Y:+1.2",
-      "created_at": "2026-08-11 15:00:48"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-k6z0rxyEl1pW",
-      "title": "8/13教學使用魚槍",
-      "url": "https://www.chickpt.com.tw/job-k6z0rxyEl1pW",
-      "source": "小雞上工-電腦",
-      "score": 52,
-      "x_budget": 40,
-      "y_urgency": 0.6,
-      "vector": {
-        "urgency": 0.65,
-        "budget": 0.4,
-        "skill_fit": 0.5,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q2 | X:-2(自動化) Y:+3(報酬) | 商機座標 Dash-X:40 Dash-Y:+0.6",
-      "created_at": "2026-08-11 11:00:49"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081102SETY33",
-      "title": "長期外包】尋找熟悉 Claude Code 的開發夥伴｜每月 5-6 個 MVP 快速開發",
-      "url": "https://www.tasker.com.tw/cases/TK26081102SETY33",
-      "source": "Tasker出任務",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-11 05:00:49"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081101TTCS63",
-      "title": "word需要轉換成excel",
-      "url": "https://www.tasker.com.tw/cases/TK26081101TTCS63",
-      "source": "Tasker出任務",
-      "score": 80,
-      "x_budget": 90,
-      "y_urgency": 0.8,
-      "vector": {
-        "urgency": 0.7,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+8(自動化) Y:+4(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.8",
-      "created_at": "2026-08-11 04:00:51"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26081013XRCT72",
-      "title": "懂自動化控制(電機整合)， 電控人員，有設備安裝經驗",
-      "url": "https://www.tasker.com.tw/cases/TK26081013XRCT72",
-      "source": "Tasker出任務",
-      "score": 48,
-      "x_budget": 25,
-      "y_urgency": 0.8,
-      "vector": {
-        "urgency": 0.7,
-        "budget": 0.25,
-        "skill_fit": 0.5,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q2 | X:-5(自動化) Y:+4(報酬) | 商機座標 Dash-X:25 Dash-Y:+0.8",
-      "created_at": "2026-08-10 14:00:52"
-    },
-    {
-      "post_id": "https://www.tasker.com.tw/cases/TK26080912RCIW47",
-      "title": "AI 數字人社群帳號 海外市場操盤顧問(IG/TikTok 帳號 0→1 建置與運營)",
-      "url": "https://www.tasker.com.tw/cases/TK26080912RCIW47",
-      "source": "Tasker出任務",
-      "score": 88,
-      "x_budget": 85,
-      "y_urgency": 1.6,
-      "vector": {
-        "urgency": 0.9,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+8(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.6",
-      "created_at": "2026-08-10 11:00:49"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-PE70eZ3MRm8v",
-      "title": "架設ai agent",
-      "url": "https://www.chickpt.com.tw/job-PE70eZ3MRm8v",
-      "source": "小雞上工-電腦",
-      "score": 82,
-      "x_budget": 85,
-      "y_urgency": 1.2,
-      "vector": {
-        "urgency": 0.8,
-        "budget": 0.85,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+6(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.2",
-      "created_at": "2026-08-10 10:00:48"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-zrn0gn6X85gE",
-      "title": "徵求 Word 排版校對協助",
-      "url": "https://www.chickpt.com.tw/job-zrn0gn6X85gE",
-      "source": "小雞上工-電腦",
-      "score": 62,
-      "x_budget": 60,
-      "y_urgency": 0.6,
-      "vector": {
-        "urgency": 0.65,
-        "budget": 0.6,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q1 | X:+2(自動化) Y:+3(報酬) | 商機座標 Dash-X:60 Dash-Y:+0.6",
-      "created_at": "2026-08-10 09:00:49"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-NLjmnY9yl03D",
-      "title": "餐飲菜單排版設計",
-      "url": "https://www.chickpt.com.tw/job-NLjmnY9yl03D",
-      "source": "小雞上工-電腦",
-      "score": 75,
+      "post_id": "https://www.104.com.tw/job/94802",
+      "title": "遠端/旅遊影音社群小編/行銷企劃(績效獎勵金另計)",
+      "url": "https://www.104.com.tw/job/94802",
+      "source": "104 (金湶豹有限公司)",
+      "score": 65,
       "x_budget": 80,
-      "y_urgency": 0.8,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.7,
+        "urgency": 0.5,
         "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+6(自動化) Y:+4(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.8",
-      "created_at": "2026-08-10 07:00:51"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-08 04:00:34"
     },
     {
-      "post_id": "https://www.chickpt.com.tw/job-VK8m2AxEB0wo",
-      "title": "需要剪房子介紹影片，AI後置傢俱",
-      "url": "https://www.chickpt.com.tw/job-VK8m2AxEB0wo",
-      "source": "小雞上工-電腦",
-      "score": 88,
-      "x_budget": 85,
-      "y_urgency": 1.6,
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1794068833.A.EAC.html",
+      "title": "[代買] FTISLAND CONCERT 'FTSODE' IN TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1794068833.A.EAC.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.9,
-        "budget": 0.85,
+        "urgency": 0.5,
+        "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+7(自動化) Y:+8(報酬) | 商機座標 Dash-X:85 Dash-Y:+1.6",
-      "created_at": "2026-08-10 06:00:47"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-07 21:22:27"
     },
     {
-      "post_id": "https://www.chickpt.com.tw/job-6y71vRMXj1nw",
-      "title": "台中市_兒童游泳教學",
-      "url": "https://www.chickpt.com.tw/job-6y71vRMXj1nw",
+      "post_id": "https://www.chickpt.com.tw/job-yMa5BDWr7mJN",
+      "title": "文獻APA格式和文章排版協助確認",
+      "url": "https://www.chickpt.com.tw/job-yMa5BDWr7mJN",
       "source": "小雞上工-電腦",
-      "score": 68,
-      "x_budget": 60,
-      "y_urgency": 1.0,
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
       "vector": {
-        "urgency": 0.75,
-        "budget": 0.6,
+        "urgency": 0.5,
+        "budget": 0.8,
         "skill_fit": 0.8,
         "low_competition": 0.75,
         "freshness": 0.95
       },
-      "ai_reason": "四象限 Q1 | X:+2(自動化) Y:+5(報酬) | 商機座標 Dash-X:60 Dash-Y:+1.0",
-      "created_at": "2026-08-10 03:00:49"
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-06 22:39:15"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-YqRmJXWk25Zd",
+      "title": "幫我製作作品集PPT",
+      "url": "https://www.chickpt.com.tw/job-YqRmJXWk25Zd",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-06 13:39:24"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793971625.A.BAB.html",
+      "title": "[英國] ★破千好評 THE ROW/LEMAIRE/PRIVATE WHITE V.C./DeMellier",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793971625.A.BAB.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-06 13:39:24"
+    },
+    {
+      "post_id": "https://www.104.com.tw/job/97cc4",
+      "title": "[ 遠端兼職 ] AI Search Engine Evaluator - Chinese Traditional (Taiwan)",
+      "url": "https://www.104.com.tw/job/97cc4",
+      "source": "104 (RWS Group/SDL plc_英商思迪股份有限公司)",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-05 13:53:47"
+    },
+    {
+      "post_id": "https://www.104.com.tw/job/97ahg",
+      "title": "全遠端包月合作設計師（平面設計／短影音剪輯）",
+      "url": "https://www.104.com.tw/job/97ahg",
+      "source": "104 (旭成國際有限公司)",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-04 13:41:37"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793761905.A.EE6.html",
+      "title": "[代買] OH MY GIRL FANMEETING IN TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793761905.A.EE6.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-04 04:34:12"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793761657.A.427.html",
+      "title": "[代買] TungpangJessie 1st Taipei Fan Meeting",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793761657.A.427.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-04 04:34:12"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-jJo59npXz0zw",
+      "title": "社群企劃小編 規劃2篇社群貼文",
+      "url": "https://www.chickpt.com.tw/job-jJo59npXz0zw",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-03 13:30:28"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-6y71v6wdN1nw",
+      "title": "excel 會計資訊導論作業",
+      "url": "https://www.chickpt.com.tw/job-6y71v6wdN1nw",
+      "source": "小雞上工-電腦",
+      "score": 70,
+      "x_budget": 90,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.9,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
+      "created_at": "2026-11-03 13:30:28"
+    },
+    {
+      "post_id": "https://www.104.com.tw/job/8n5ie",
+      "title": "Indesign美編排版",
+      "url": "https://www.104.com.tw/job/8n5ie",
+      "source": "104 (泉湧美術印刷企業有限公司)",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-03 13:30:28"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-LkK5YDyLM1VW",
+      "title": "建築結構學單次教學（靜定梁..等）",
+      "url": "https://www.chickpt.com.tw/job-LkK5YDyLM1VW",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-02 04:00:32"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793573291.A.0DA.html",
+      "title": "[代買] PENTAGON 10th Anniversary in TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793573291.A.0DA.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-11-02 04:00:32"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793427955.A.584.html",
+      "title": "[代買] KIM SO WON FANMEETING IN TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793427955.A.584.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-31 11:36:30"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793427505.A.B65.html",
+      "title": "[代買] KARD 2027 WORLD TOUR IN TAIPEI",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793427505.A.B65.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-31 11:36:30"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793375397.A.710.html",
+      "title": "[英國] ★Selfridges折10% EVE LOM/TUMI/MAISON FRANCIS KURKDJIAN",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793375397.A.710.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-30 21:53:47"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/soho/M.1791898824.A.B3E.html",
+      "title": "[合作] 徵求幣圈兼職合作推廣夥伴｜自動化投資",
+      "url": "https://www.ptt.cc/bbs/soho/M.1791898824.A.B3E.html",
+      "source": "PTT-SOHO",
+      "score": 70,
+      "x_budget": 90,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.9,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
+      "created_at": "2026-10-30 12:01:07"
+    },
+    {
+      "post_id": "https://www.104.com.tw/job/975je",
+      "title": "個人品牌社群與影音助理｜IG 經營・修圖排版・影片剪輯",
+      "url": "https://www.104.com.tw/job/975je",
+      "source": "104 (和順中藥房)",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-30 04:03:40"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-QJlmXoblg0XZ",
+      "title": "11/7國中數學教學",
+      "url": "https://www.chickpt.com.tw/job-QJlmXoblg0XZ",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-29 22:22:20"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-XqY089dVzmn8",
+      "title": "求協助排版人員",
+      "url": "https://www.chickpt.com.tw/job-XqY089dVzmn8",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-28 03:41:39"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-pwY0qpz3k5dM",
+      "title": "AI 公益服務產品測試",
+      "url": "https://www.chickpt.com.tw/job-pwY0qpz3k5dM",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-27 11:29:38"
+    },
+    {
+      "post_id": "https://www.chickpt.com.tw/job-qr3mAoRoA57P",
+      "title": "3份高中模考題排版整理",
+      "url": "https://www.chickpt.com.tw/job-qr3mAoRoA57P",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-10-25 20:19:03"
     }
   ],
   "feedback_logs": [],
   "keywords": {
-    "data_automation": [
-      "API",
-      "Excel",
-      "VBA",
-      "建檔",
-      "抓資料",
-      "整理資料",
-      "爬蟲",
-      "自動化",
-      "資料處理",
-      "轉檔"
-    ],
     "ai_planning": [
       "AI",
       "AI工具",
@@ -942,18 +930,29 @@
       "提案",
       "教人",
       "教學",
+      "教會",
       "生成式AI",
       "短影音",
       "簡報",
       "美化",
-      "自動化流程",
-      "要學"
+      "自動化流程"
+    ],
+    "data_automation": [
+      "API",
+      "Excel",
+      "VBA",
+      "建檔",
+      "抓資料",
+      "整理資料",
+      "爬蟲",
+      "自動化",
+      "資料處理",
+      "轉檔"
     ],
     "japanese_niche": [
       "代聯絡",
       "日文 商務",
       "日文急件",
-      "日本代",
       "日本代打",
       "日本代溝通",
       "日翻中 急",
@@ -961,8 +960,7 @@
     ],
     "general": [
       "ai_planning",
-      "data_automation",
-      "one_time_ritual"
+      "data_automation"
     ],
     "one_time_ritual": [
       "求婚佈置"

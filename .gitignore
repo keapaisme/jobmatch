@@ -28,3 +28,8 @@ __pycache__/
 .idea/
 .vscode/
 
+
+# 本地-only 紀錄與封存區
+request_exif.jsonl
+archive/
+.venv/

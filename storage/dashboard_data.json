@@ -1,12 +1,48 @@
 {
-  "updated_at": "2026-12-18 11:55:10",
+  "updated_at": "2026-12-18 17:17:52",
   "stats": {
-    "total_seen": 341,
+    "total_seen": 343,
     "high_value_count": 51,
-    "deduplicated_count": 291,
+    "deduplicated_count": 293,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1797608827.A.9DD.html",
+      "title": "[英國] ★Selfridges現折10% AB藍霜/SISLEY/萬寶龍/MAISON MARGIELA",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1797608827.A.9DD.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-18 17:17:49"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1797608825.A.219.html",
+      "title": "[英國] ★Saint Laurent/YSL/THEORY/TOD'S豆豆鞋/MONCLER/DE BEERS",
+      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1797608825.A.219.html",
+      "source": "PTT-HelpBuy",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-18 17:17:49"
+    },
     {
       "post_id": "https://www.chickpt.com.tw/job-Yn71VQJKOmj2",
       "title": "12/22完成簡報",
@@ -870,42 +906,6 @@
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
       "created_at": "2026-10-30 21:53:47"
-    },
-    {
-      "post_id": "https://www.ptt.cc/bbs/soho/M.1791898824.A.B3E.html",
-      "title": "[合作] 徵求幣圈兼職合作推廣夥伴｜自動化投資",
-      "url": "https://www.ptt.cc/bbs/soho/M.1791898824.A.B3E.html",
-      "source": "PTT-SOHO",
-      "score": 70,
-      "x_budget": 90,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.9,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
-      "created_at": "2026-10-30 12:01:07"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/975je",
-      "title": "個人品牌社群與影音助理｜IG 經營・修圖排版・影片剪輯",
-      "url": "https://www.104.com.tw/job/975je",
-      "source": "104 (和順中藥房)",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-10-30 04:03:40"
     }
   ],
   "feedback_logs": [],

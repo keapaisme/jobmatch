@@ -1,12 +1,48 @@
 {
-  "updated_at": "2026-12-20 21:00:55",
+  "updated_at": "2026-12-21 03:43:43",
   "stats": {
-    "total_seen": 346,
+    "total_seen": 348,
     "high_value_count": 51,
-    "deduplicated_count": 296,
+    "deduplicated_count": 298,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.chickpt.com.tw/job-Vj65wqALamPy",
+      "title": "土地變更企劃書word檔整理",
+      "url": "https://www.chickpt.com.tw/job-Vj65wqALamPy",
+      "source": "小雞上工-電腦",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-21 03:43:40"
+    },
+    {
+      "post_id": "https://www.ptt.cc/bbs/Soft_Job/M.1797814677.A.688.html",
+      "title": "[請益] 如何讓AI撰寫的程式符合內部規範",
+      "url": "https://www.ptt.cc/bbs/Soft_Job/M.1797814677.A.688.html",
+      "source": "PTT-Soft_Job",
+      "score": 65,
+      "x_budget": 80,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.8,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
+      "created_at": "2026-12-21 03:43:40"
+    },
     {
       "post_id": "https://www.chickpt.com.tw/job-NLjmnY89x03D",
       "title": "arduino作品教學",
@@ -870,42 +906,6 @@
       },
       "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
       "created_at": "2026-11-03 13:30:28"
-    },
-    {
-      "post_id": "https://www.chickpt.com.tw/job-LkK5YDyLM1VW",
-      "title": "建築結構學單次教學（靜定梁..等）",
-      "url": "https://www.chickpt.com.tw/job-LkK5YDyLM1VW",
-      "source": "小雞上工-電腦",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-11-02 04:00:32"
-    },
-    {
-      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793573291.A.0DA.html",
-      "title": "[代買] PENTAGON 10th Anniversary in TAIPEI",
-      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793573291.A.0DA.html",
-      "source": "PTT-HelpBuy",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-11-02 04:00:32"
     }
   ],
   "feedback_logs": [],

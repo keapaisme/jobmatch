@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-22 06:04:24",
+  "updated_at": "2026-12-22 18:40:38",
   "stats": {
-    "total_seen": 348,
+    "total_seen": 349,
     "high_value_count": 51,
-    "deduplicated_count": 298,
+    "deduplicated_count": 299,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.ptt.cc/bbs/soho/M.1797927993.A.C1A.html",
+      "title": "簡易平面設計｜文字校對｜資料處理",
+      "url": "https://www.ptt.cc/bbs/soho/M.1797927993.A.C1A.html",
+      "source": "PTT-SOHO",
+      "score": 70,
+      "x_budget": 90,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.9,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
+      "created_at": "2026-12-22 18:40:36"
+    },
     {
       "post_id": "https://www.chickpt.com.tw/job-Vj65wqALamPy",
       "title": "土地變更企劃書word檔整理",
@@ -887,24 +905,6 @@
         "freshness": 0.95
       },
       "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
-      "created_at": "2026-11-03 13:30:28"
-    },
-    {
-      "post_id": "https://www.104.com.tw/job/8n5ie",
-      "title": "Indesign美編排版",
-      "url": "https://www.104.com.tw/job/8n5ie",
-      "source": "104 (泉湧美術印刷企業有限公司)",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
       "created_at": "2026-11-03 13:30:28"
     }
   ],

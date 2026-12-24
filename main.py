@@ -1,4 +1,4 @@
-# main.py v1.9 (2026-12-24)：依使用者指示移除 PTT 爬蟲來源，平台由 5 個減為 4 個（104/小雞/Tasker/Dcard），其餘流程不變。
+# main.py v1.10 (2026-12-24)：黑名單遷移至獨立狀態檔 blacklist_state.json（Actions auto-commit 持久化）；match_keywords 合併靜態+動態黑名單。
 import yaml
 from dotenv import load_dotenv
 import time
@@ -15,6 +15,7 @@ from evaluator.ai_scorer import AIScorer
 from evaluator.keyword_manager import KeywordManager
 from storage.db import DatabaseManager
 from storage.export_dashboard import export_dashboard_data
+from utils.blacklist import get_merged_exclude
 
 load_dotenv('.env')
 
@@ -54,7 +55,8 @@ def match_keywords(post, config):
     # 防禦性排除：PTT-HelpBuy 看板的代購文一律不視為商機
     if "HelpBuy" in post.get("source", "") or "/bbs/HelpBuy/" in post.get("url", ""):
         return None
-    global_exclude = config.get("global_exclude", [])
+    # v1.10：合併靜態排除 (config.yaml global_exclude) + 動態黑名單 (blacklist_state.json)
+    global_exclude = get_merged_exclude(config)
     keywords_dict = config.get("keywords", {})
     min_wage = config.get("min_hourly_wage", 300)
 

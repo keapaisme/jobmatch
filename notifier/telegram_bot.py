@@ -3,6 +3,7 @@ import requests
 import yaml
 import os
 import json
+from utils.blacklist import add_keywords  # v1.4：黑名單改寫獨立狀態檔 blacklist_state.json
 
 # 待審案件暫存佇列路徑
 REVIEW_QUEUE_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "storage", "review_queue.json")
@@ -294,20 +295,16 @@ class TelegramNotifier:
                 print(f"[反饋] getUpdates 處理異常: {e}")
                 return
 
-        # --- 共用：寫入黑名單 + 發送學習報告 ---
-        new_added = []
-        if disliked_keywords and os.path.exists(config_path):
-            with open(config_path, "r", encoding="utf-8") as f:
-                cfg = yaml.safe_load(f)
-            current_excludes = set(cfg.get("global_exclude", []))
-            for kw in disliked_keywords:
-                if kw not in current_excludes:
-                    current_excludes.add(kw)
-                    new_added.append(kw)
-            if new_added:
-                cfg["global_exclude"] = list(current_excludes)
-                with open(config_path, "w", encoding="utf-8") as f:
-                    yaml.dump(cfg, f, allow_unicode=True)
+        # --- 共用：寫入黑名單 + 發送學習報告 (v1.4：改寫獨立狀態檔，供 Actions auto-commit 持久化) ---
+        static_excludes = []
+        if os.path.exists(config_path):
+            try:
+                with open(config_path, "r", encoding="utf-8") as f:
+                    cfg = yaml.safe_load(f)
+                static_excludes = cfg.get("global_exclude", []) or []
+            except Exception:
+                pass
+        new_added = add_keywords(disliked_keywords, static_excludes=static_excludes)
 
         if new_added or liked_categories:
             dislike_str = ", ".join(new_added)

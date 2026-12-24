@@ -1,12 +1,17 @@
 """
-utils/feedback_listener.py - Telegram 即時按鈕反饋監聽器 v1.0
+utils/feedback_listener.py - Telegram 即時按鈕反饋監聽器 v1.1
 變更簡述：24h 極輕量背景監聽器 (<3MB RAM)。專門監聽 Telegram 手機端按鈕點擊，
-          於 0.5 秒內向手機回應 answerCallbackQuery 彈出 Toast 視窗，並自動將 👎 關鍵字寫入 config.yaml。
+          於 0.5 秒內向手機回應 answerCallbackQuery 彈出 Toast 視窗，並自動將 👎 關鍵字寫入 blacklist_state.json。
 """
 import time
 import os
+import sys
 import yaml
 import requests
+
+# 確保以腳本模式執行時也能 import utils.blacklist
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils.blacklist import add_keywords
 
 def get_config():
     path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "config.yaml")
@@ -57,15 +62,11 @@ def start_listener():
                         "show_alert": True
                     }, timeout=5)
 
-                    # 2. 自動寫入 config.yaml
-                    config, config_path = get_config()
-                    current_excludes = set(config.get("global_exclude", []))
-                    if keyword and keyword not in current_excludes:
-                        current_excludes.add(keyword)
-                        config["global_exclude"] = list(current_excludes)
-                        with open(config_path, "w", encoding="utf-8") as f:
-                            yaml.dump(config, f, allow_unicode=True)
-                        print(f"🛑 [黑名單學習] 使用者點擊 👎，已成功將 '{keyword}' 加入 global_exclude！")
+                    # 2. 自動寫入 blacklist_state.json (v1.1：獨立狀態檔，不再改寫 config.yaml)
+                    config, _ = get_config()
+                    added = add_keywords([keyword], static_excludes=(config.get("global_exclude", []) or []))
+                    if added:
+                        print(f"🛑 [黑名單學習] 使用者點擊 👎，已成功將 '{keyword}' 加入 blacklist_state.json！")
 
                 # 手機端點擊 👍 有用
                 elif data.startswith("like|"):

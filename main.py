@@ -1,10 +1,10 @@
+# main.py v1.9 (2026-12-24)：依使用者指示移除 PTT 爬蟲來源，平台由 5 個減為 4 個（104/小雞/Tasker/Dcard），其餘流程不變。
 import yaml
 from dotenv import load_dotenv
 import time
 import os
 import re
 import argparse
-from scrapers.ptt import PTTScraper
 from scrapers.job104 import Job104Scraper
 from scrapers.xiao_ji import XiaoJiScraper
 from scrapers.tasker import TaskerScraper
@@ -51,6 +51,9 @@ CATEGORY_EMOJI = {
 def match_keywords(post, config):
     title = post["title"]
     title_lower = title.lower()
+    # 防禦性排除：PTT-HelpBuy 看板的代購文一律不視為商機
+    if "HelpBuy" in post.get("source", "") or "/bbs/HelpBuy/" in post.get("url", ""):
+        return None
     global_exclude = config.get("global_exclude", [])
     keywords_dict = config.get("keywords", {})
     min_wage = config.get("min_hourly_wage", 300)
@@ -136,7 +139,6 @@ def run_once():
     keyword_manager = KeywordManager(config.get("keywords", {}), eval_config)
     db = DatabaseManager()
 
-    ptt_scraper    = PTTScraper(config["targets"]["ptt"]["boards"])
     job104_scraper  = Job104Scraper(config["targets"]["job104"]["keywords"])
     xiaoji_scraper  = XiaoJiScraper(config["targets"]["xiao_ji"]["categories"])
     tasker_scraper  = TaskerScraper()
@@ -147,7 +149,6 @@ def run_once():
 
     # 1. 抓取資料
     posts = []
-    posts.extend(ptt_scraper.fetch_latest_posts())
     posts.extend(job104_scraper.fetch_latest_posts())
     posts.extend(xiaoji_scraper.fetch_latest_posts())
     posts.extend(tasker_scraper.fetch_latest_posts())

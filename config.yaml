@@ -147,14 +147,6 @@ targets:
     - 外包 爬蟲
     - 排版
     - 專案 外包
-  ptt:
-    boards:
-    - SOHO
-    - translator
-    - CodeJob
-    - HelpBuy
-    - Soft_Job
-    fetch_interval_hours: 2
   tasker:
     enabled: true
     fetch_interval_hours: 2

@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-27 12:33:57",
+  "updated_at": "2026-12-27 21:50:02",
   "stats": {
-    "total_seen": 351,
+    "total_seen": 352,
     "high_value_count": 51,
-    "deduplicated_count": 301,
+    "deduplicated_count": 302,
     "feedback_count": 0
   },
   "opportunities": [
+    {
+      "post_id": "https://www.chickpt.com.tw/job-eVz1NZEz61aB",
+      "title": "需要TEJ專業人才 可以幫我抓資料跑數據",
+      "url": "https://www.chickpt.com.tw/job-eVz1NZEz61aB",
+      "source": "小雞上工-電腦",
+      "score": 70,
+      "x_budget": 90,
+      "y_urgency": 0.0,
+      "vector": {
+        "urgency": 0.5,
+        "budget": 0.9,
+        "skill_fit": 0.8,
+        "low_competition": 0.75,
+        "freshness": 0.95
+      },
+      "ai_reason": "四象限 Q4 | X:+8(自動化) Y:+0(報酬) | 商機座標 Dash-X:90 Dash-Y:+0.0",
+      "created_at": "2026-12-27 21:50:01"
+    },
     {
       "post_id": "https://www.chickpt.com.tw/job-bAn5EJ8GN0vW",
       "title": "整理資料",
@@ -875,24 +893,6 @@
       "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793761905.A.EE6.html",
       "title": "[代買] OH MY GIRL FANMEETING IN TAIPEI",
       "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793761905.A.EE6.html",
-      "source": "PTT-HelpBuy",
-      "score": 65,
-      "x_budget": 80,
-      "y_urgency": 0.0,
-      "vector": {
-        "urgency": 0.5,
-        "budget": 0.8,
-        "skill_fit": 0.8,
-        "low_competition": 0.75,
-        "freshness": 0.95
-      },
-      "ai_reason": "四象限 Q4 | X:+6(自動化) Y:+0(報酬) | 商機座標 Dash-X:80 Dash-Y:+0.0",
-      "created_at": "2026-11-04 04:34:12"
-    },
-    {
-      "post_id": "https://www.ptt.cc/bbs/HelpBuy/M.1793761657.A.427.html",
-      "title": "[代買] TungpangJessie 1st Taipei Fan Meeting",
-      "url": "https://www.ptt.cc/bbs/HelpBuy/M.1793761657.A.427.html",
       "source": "PTT-HelpBuy",
       "score": 65,
       "x_budget": 80,
